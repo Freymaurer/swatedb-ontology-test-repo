@@ -1,0 +1,7 @@
+import:
+  include:
+    - "*.obo"
+    - "*.owl"
+externals:
+  - https://raw.githubusercontent.com/HUPO-PSI/psi-ms-CV/master/psi-ms.obo
+
