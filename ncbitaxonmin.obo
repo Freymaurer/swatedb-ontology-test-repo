@@ -86,7 +86,7 @@ synonym: "Bacillus pyocyaneus" RELATED synonym []
 synonym: "Bacterium aeruginosum" RELATED synonym []
 synonym: "Bacterium pyocyaneum" RELATED synonym []
 synonym: "Micrococcus pyocyaneus" RELATED synonym []
-synonym: "probable synonym or variety: \" RELATED Pseudomonas []
+synonym: "probable synonym or variety: " RELATED Pseudomonas []
 synonym: "Pseudomonas polycolor" RELATED synonym []
 synonym: "Pseudomonas pyocyanea" RELATED synonym []
 xref: GC_ID:11
