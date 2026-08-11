@@ -1782,7 +1782,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:274
 name: Thermus thermophilus
 alt_id: NCBITaxon:273
-synonym: "\" RELATED Flavobacterium []
+synonym: "" RELATED Flavobacterium []
 synonym: "Thermus aquaticus (SUBSP. FLAVUS)" RELATED synonym []
 synonym: "Thermus aquaticus (SUBSP. THERMOPHILUS)" RELATED synonym []
 synonym: "Thermus aquaticus flavus" RELATED synonym []
@@ -2028,7 +2028,7 @@ alt_id: NCBITaxon:1232852
 alt_id: NCBITaxon:1633654
 alt_id: NCBITaxon:169401
 alt_id: NCBITaxon:501758
-synonym: "\" RELATED Micrococcus []
+synonym: "" RELATED Micrococcus []
 synonym: "Bacteridium luteum" RELATED synonym []
 synonym: "Micrococcus lysodeikticus" RELATED synonym []
 synonym: "Sarcina lutea" RELATED synonym []
@@ -2667,7 +2667,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:235
 name: Brucella abortus
-synonym: "\" RELATED Bacillus []
+synonym: "" RELATED Bacillus []
 synonym: "Bacterium abortus" RELATED synonym []
 synonym: "Brucella melitensis biovar Abortus" RELATED synonym []
 synonym: "Brucella melitensis bv. Abortus" EXACT equivalent_name []
@@ -3666,7 +3666,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:347
 name: Xanthomonas oryzae
-synonym: "\" RELATED Pseudomonas []
+synonym: "" RELATED Pseudomonas []
 xref: GC_ID:11
 xref: PMID:2275852
 property_value: has_rank NCBITaxon:species
@@ -6257,7 +6257,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1334
 name: Streptococcus dysgalactiae
-synonym: "\" RELATED Group []
+synonym: "" RELATED Group []
 synonym: "Streptococcus pseudogalactiae" RELATED synonym []
 xref: GC_ID:11
 property_value: has_rank NCBITaxon:species
@@ -6507,7 +6507,7 @@ id: NCBITaxon:1255
 name: Pediococcus pentosaceus
 alt_id: NCBITaxon:2687303
 alt_id: NCBITaxon:2803955
-synonym: "\" RELATED Pediococcus []
+synonym: "" RELATED Pediococcus []
 synonym: "Pediococcus hennebergii" RELATED synonym []
 xref: GC_ID:11
 property_value: has_rank NCBITaxon:species
@@ -10973,7 +10973,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:2102
 name: Mycoplasma mycoides
 alt_id: NCBITaxon:2521
-synonym: "\" RELATED Microbe []
+synonym: "" RELATED Microbe []
 synonym: "Asterococcus mycoides" RELATED synonym []
 synonym: "Asteromyces peripneumoniae bovis" RELATED synonym []
 synonym: "Borrelomyces peripneumoniae" RELATED synonym []
@@ -12199,7 +12199,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1836
 name: Saccharopolyspora erythraea
-synonym: "\" RELATED Streptomyces []
+synonym: "" RELATED Streptomyces []
 synonym: "Actinomyces erythreus" RELATED synonym []
 synonym: "Streptomyces erythraeus" RELATED synonym []
 xref: GC_ID:11
@@ -12594,7 +12594,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1260
 name: Finegoldia magna
-synonym: "\" RELATED Diplococcus []
+synonym: "" RELATED Diplococcus []
 synonym: "Peptococcus magnus" RELATED synonym []
 synonym: "Peptostreptococcus magnus" RELATED synonym []
 xref: GC_ID:11
@@ -12723,7 +12723,7 @@ name: Methanothermobacter thermautotrophicus
 alt_id: NCBITaxon:1653848
 alt_id: NCBITaxon:2165
 alt_id: NCBITaxon:2166
-synonym: "\" RELATED Methanobacterium []
+synonym: "" RELATED Methanobacterium []
 synonym: "Methanobacterium thermalcaliphilum" RELATED synonym []
 synonym: "Methanobacterium thermalcaliphilum corrig. Blotevogel et al. 1988" RELATED synonym []
 synonym: "Methanobacterium thermautotrophicum corrig. Zeikus and Wolfe 1972 (Approved Lists 1980)" RELATED synonym []
@@ -14545,10 +14545,10 @@ alt_id: NCBITaxon:136161
 alt_id: NCBITaxon:298140
 alt_id: NCBITaxon:443
 alt_id: NCBITaxon:89582
-synonym: "\" RELATED Acetobacter []
-synonym: "\" RELATED Acetobacter []
-synonym: "\" RELATED Gluconobacter []
-synonym: "\" RELATED Gluconobacter []
+synonym: "" RELATED Acetobacter []
+synonym: "" RELATED Acetobacter []
+synonym: "" RELATED Gluconobacter []
+synonym: "" RELATED Gluconobacter []
 synonym: "Acetobacter capsulatum" RELATED synonym []
 synonym: "Acetobacter dioxyacetonicus" RELATED synonym []
 synonym: "Acetobacter gluconicum" RELATED synonym []
@@ -16117,7 +16117,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:2148
 name: Acholeplasma laidlawii
-synonym: "\" RELATED Types []
+synonym: "" RELATED Types []
 synonym: "Asterococcus laidlawii" RELATED synonym []
 synonym: "Mycoplasma laidlawii" RELATED synonym []
 synonym: "Sapromyces laidlawi AB" RELATED synonym []
@@ -16671,7 +16671,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:1665
 name: Arthrobacter globiformis
 alt_id: NCBITaxon:516996
-synonym: "\" RELATED Achromobacter []
+synonym: "" RELATED Achromobacter []
 synonym: "Achromobacter globiforme" RELATED synonym []
 synonym: "Bacterium globiforme" RELATED synonym []
 synonym: "Corynebacterium globiforme" RELATED synonym []
@@ -21328,7 +21328,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:193
 name: Azospirillum lipoferum
-synonym: "\" RELATED Spirillum []
+synonym: "" RELATED Spirillum []
 xref: GC_ID:11
 xref: PMID:31649088
 xref: PMID:356945
@@ -21377,7 +21377,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:34105
 name: Streptobacillus moniliformis
-synonym: "\" RELATED Actinobacillus []
+synonym: "" RELATED Actinobacillus []
 synonym: "Actinomyces muris" RELATED synonym []
 synonym: "Actinomyces muris ratti" RELATED synonym []
 synonym: "Asterococcus muris" RELATED synonym []
@@ -22815,7 +22815,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:668
 name: Aliivibrio fischeri
 alt_id: NCBITaxon:28170
-synonym: "\" RELATED Bacterium []
+synonym: "" RELATED Bacterium []
 synonym: "Achromobacter fischeri" RELATED synonym []
 synonym: "Bacillus fischeri" RELATED synonym []
 synonym: "Bacillus phosphorescens indigenus" RELATED synonym []
@@ -23042,7 +23042,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:856
 name: Fusobacterium varium
-synonym: "\" RELATED Sphaerophorus []
+synonym: "" RELATED Sphaerophorus []
 synonym: "Actinomyces pseudo-necro-phorus" RELATED synonym []
 synonym: "Bacteroides varius" RELATED synonym []
 synonym: "Fusibacterium pseudonecrophorum" EXACT equivalent_name []
@@ -23161,7 +23161,7 @@ id: NCBITaxon:1828
 name: Rhodococcus fascians
 alt_id: NCBITaxon:1653479
 alt_id: NCBITaxon:36815
-synonym: "\" RELATED Mycobacterium []
+synonym: "" RELATED Mycobacterium []
 synonym: "Bacterium fascians" RELATED synonym []
 synonym: "Corynebacterium fascians" RELATED synonym []
 synonym: "Phytomonas fascians" RELATED synonym []
@@ -23837,9 +23837,9 @@ alt_id: NCBITaxon:2610882
 alt_id: NCBITaxon:2808899
 alt_id: NCBITaxon:2859954
 alt_id: NCBITaxon:86181
-synonym: "\" RELATED Chromobacterium []
-synonym: "\" RELATED Chromobacterium []
-synonym: "\" RELATED Chromobacterium []
+synonym: "" RELATED Chromobacterium []
+synonym: "" RELATED Chromobacterium []
+synonym: "" RELATED Chromobacterium []
 synonym: "Bacillus berolinensis" RELATED synonym []
 synonym: "Bacillus lividus" RELATED synonym []
 synonym: "Bacillus violaceus berolinensis" RELATED synonym []
@@ -25684,7 +25684,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:28123
 name: Porphyromonas asaccharolytica
-synonym: "\" RELATED Bacteroides []
+synonym: "" RELATED Bacteroides []
 synonym: "Bacteroides asaccharolyticus" RELATED synonym []
 synonym: "Bacteroides melaninogenicus subsp. asacharolyticus" RELATED synonym []
 xref: GC_ID:11
@@ -28937,7 +28937,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:850
 name: Fusobacterium mortiferum
 alt_id: NCBITaxon:36851
-synonym: "\" RELATED Spherophorus []
+synonym: "" RELATED Spherophorus []
 synonym: "Bacillus mortiferus" RELATED synonym []
 synonym: "Bacillus necroticus" RELATED synonym []
 synonym: "Bacteroides freundii" RELATED synonym []
@@ -30359,7 +30359,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:97393
 name: Ferroplasma acidarmanus
-synonym: "\" RELATED Ferroplasma []
+synonym: "" RELATED Ferroplasma []
 xref: GC_ID:11
 xref: PMID:10710303
 xref: PMID:15066799
@@ -32688,7 +32688,7 @@ synonym: "Bacterium cichorii" RELATED synonym []
 synonym: "Bacterium formosanum" RELATED synonym []
 synonym: "Chlorobacter cichorii" RELATED synonym []
 synonym: "Phytomonas cichorii" RELATED synonym []
-synonym: "probable synonym: \" RELATED Pseudomonas []
+synonym: "probable synonym: " RELATED Pseudomonas []
 synonym: "Pseudomonas endiviae" RELATED synonym []
 synonym: "Pseudomonas papaveris" RELATED synonym []
 xref: GC_ID:11
@@ -33018,7 +33018,7 @@ name: Komagataeibacter xylinus
 alt_id: NCBITaxon:126780
 alt_id: NCBITaxon:168382
 alt_id: NCBITaxon:168383
-synonym: "\" RELATED Komagatabacter []
+synonym: "" RELATED Komagatabacter []
 synonym: "Acetobacter aceti subsp. xylinum" RELATED synonym []
 synonym: "Acetobacter aceti subsp. xylinus" RELATED synonym []
 synonym: "Acetobacter aceti xylinum" RELATED synonym []
@@ -34674,7 +34674,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:56460
 name: Xanthomonas vesicatoria
-synonym: "\" RELATED Xanthomonas []
+synonym: "" RELATED Xanthomonas []
 xref: GC_ID:11
 xref: PMID:10843065
 property_value: has_rank NCBITaxon:species
@@ -36962,7 +36962,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1859
 name: Frankia alni
-synonym: "\" RELATED Streptomyces []
+synonym: "" RELATED Streptomyces []
 synonym: "Actinomyces alni" RELATED synonym []
 synonym: "Aktinomyces alni" RELATED synonym []
 synonym: "Frankia alni (Woronin 1866) Von Tubeuf 1895" RELATED synonym []
@@ -37182,7 +37182,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1561
 name: Clostridium baratii
-synonym: "\" RELATED Inflabilis []
+synonym: "" RELATED Inflabilis []
 synonym: "Acuformis perennis" RELATED synonym []
 synonym: "Clostridium barati" RELATED synonym []
 synonym: "Clostridium paraperfringens" RELATED synonym []
@@ -39252,7 +39252,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:83552
 name: Parachlamydia acanthamoebae
 alt_id: NCBITaxon:415228
-synonym: "\" RELATED Candidatus []
+synonym: "" RELATED Candidatus []
 synonym: "Candidatus Parachlamydia acanthamoebae" RELATED synonym []
 xref: GC_ID:11
 xref: PMID:10319462
@@ -45839,7 +45839,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:2426
 name: Teredinibacter turnerae
 alt_id: NCBITaxon:1286365
-synonym: "\" RELATED Teredinobacter []
+synonym: "" RELATED Teredinobacter []
 xref: GC_ID:11
 xref: PMID:12508896
 property_value: has_rank NCBITaxon:species
@@ -46277,7 +46277,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1852
 name: Saccharomonospora viridis
-synonym: "\" RELATED Saccharomonospora []
+synonym: "" RELATED Saccharomonospora []
 synonym: "Micropolyspora internatus" RELATED synonym []
 synonym: "Thermoactinomyces viridis" RELATED synonym []
 xref: GC_ID:11
@@ -46842,7 +46842,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:2054
 name: Gordonia bronchialis
 alt_id: NCBITaxon:39696
-synonym: "\" RELATED Gordona []
+synonym: "" RELATED Gordona []
 synonym: "Gordona bronchialis" RELATED synonym []
 synonym: "Rhodococcus bronchialis" RELATED synonym []
 xref: GC_ID:11
@@ -48266,7 +48266,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:186733
 name: Anaplasma bovis
 alt_id: NCBITaxon:28902
-synonym: "\" RELATED Kurlovia []
+synonym: "" RELATED Kurlovia []
 synonym: "Ehrlichia bovis" RELATED synonym []
 synonym: "Rickettsia bovis" RELATED synonym []
 xref: GC_ID:11
@@ -48956,7 +48956,7 @@ id: NCBITaxon:107401
 name: Tenacibaculum maritimum
 alt_id: NCBITaxon:1000
 alt_id: NCBITaxon:29532
-synonym: "\" RELATED Flexibacter []
+synonym: "" RELATED Flexibacter []
 synonym: "Cytophaga marina" RELATED synonym []
 synonym: "Flexibacter maritimus" RELATED synonym []
 xref: GC_ID:11
@@ -52194,7 +52194,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1863
 name: Dermatophilus congolensis
-synonym: "\" RELATED Streptothrix []
+synonym: "" RELATED Streptothrix []
 synonym: "Actinomyces congolensis" RELATED synonym []
 synonym: "Atinomyces dermatonomus" RELATED synonym []
 synonym: "Dermatophilus dermatonomus" RELATED synonym []
@@ -55492,7 +55492,7 @@ name: Streptomyces violaceusniger
 alt_id: NCBITaxon:1937
 alt_id: NCBITaxon:1953
 alt_id: NCBITaxon:367838
-synonym: "\" RELATED Streptomyces []
+synonym: "" RELATED Streptomyces []
 synonym: "Actinomyces violaceus-niger" RELATED synonym []
 synonym: "Streptomyces violaceiniger" EXACT equivalent_name []
 synonym: "Streptomyces violaceoniger" RELATED synonym []
@@ -58909,7 +58909,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:37915
 name: Dietzia maris
-synonym: "\" RELATED Flavobacterium []
+synonym: "" RELATED Flavobacterium []
 synonym: "Brevibacterium maris" RELATED synonym []
 synonym: "Rhodococcus maris" RELATED synonym []
 xref: GC_ID:11
@@ -59618,8 +59618,8 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:36809
 name: Mycobacteroides abscessus
-synonym: "\" RELATED Mycobacterium []
-synonym: "\" RELATED Mycobacterium []
+synonym: "" RELATED Mycobacterium []
+synonym: "" RELATED Mycobacterium []
 synonym: "Mycobacterium abscessus" RELATED synonym []
 synonym: "Mycobacterium chelonae subsp. abscessus" RELATED synonym []
 synonym: "Mycobacterium chelonei subsp. abscessus" RELATED synonym []
@@ -61215,7 +61215,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:364410
 name: Granulibacter bethesdensis
-synonym: "\" RELATED Granulobacter []
+synonym: "" RELATED Granulobacter []
 xref: GC_ID:11
 xref: PMID:16617373
 xref: PMID:17082400
@@ -65528,8 +65528,8 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:247
 name: Empedobacter brevis
-synonym: "\" RELATED Bacillus []
-synonym: "\" RELATED Flavobacterium []
+synonym: "" RELATED Bacillus []
+synonym: "" RELATED Flavobacterium []
 synonym: "Bacillus canalis parvus" RELATED synonym []
 synonym: "Bacillus canicolis brevis" RELATED synonym []
 synonym: "Bacterium breve" RELATED synonym []
@@ -67565,7 +67565,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:533
 name: Beijerinckia indica
-synonym: "\" RELATED Azotobacter []
+synonym: "" RELATED Azotobacter []
 synonym: "Azotobacter acida" RELATED synonym []
 synonym: "Azotobacter indicum" RELATED synonym []
 synonym: "Azotobacter lacticogenes" RELATED synonym []
@@ -82069,7 +82069,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:337090
 name: Chlorobium chlorochromatii
-synonym: "epibiont of the phototrophic consortium \" RELATED Chlorochromatium []
+synonym: "epibiont of the phototrophic consortium " RELATED Chlorochromatium []
 xref: GC_ID:11
 xref: PMID:16555074
 property_value: has_rank NCBITaxon:species
@@ -110654,7 +110654,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:1068590
 name: Rickettsia asembonensis
 alt_id: NCBITaxon:1068591
-synonym: "\" RELATED Candidatus []
+synonym: "" RELATED Candidatus []
 synonym: "Candidatus Rickettsia asemboensis" RELATED synonym []
 xref: GC_ID:11
 xref: PMID:23675818
@@ -113769,7 +113769,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1528
 name: Eubacterium barkeri
-synonym: "\" RELATED Inflabilis []
+synonym: "" RELATED Inflabilis []
 synonym: "Clostridium barkeri" RELATED synonym []
 synonym: "Inflabilis barati" RELATED in_part []
 xref: GC_ID:11
@@ -117201,7 +117201,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1381
 name: Atopobium minutum
-synonym: "\" RELATED Eubacterium []
+synonym: "" RELATED Eubacterium []
 synonym: "Bacteroides minutum" RELATED synonym []
 synonym: "Eubacterium minutum (Hauduroy et al. 1937) Prevot 1938" RELATED synonym []
 synonym: "Lactobacillus minutum (sic)" RELATED synonym []
@@ -117319,7 +117319,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1053551
 name: Komagataeibacter sucrofermentans
-synonym: "\" RELATED Komagatabacter []
+synonym: "" RELATED Komagatabacter []
 synonym: "Acetobacter xylinum subsp. sucrofermentans" RELATED synonym []
 synonym: "Acetobacter xylinus subsp. sucrofermentans" RELATED synonym []
 synonym: "Gluconacetobacter sucrofermentans" RELATED synonym []
@@ -129912,7 +129912,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:104100
 name: Acetobacter lovaniensis
-synonym: "\" RELATED Acetobacter []
+synonym: "" RELATED Acetobacter []
 synonym: "Acetobacter pasteurianus subsp. lovaniensis" RELATED synonym []
 xref: GC_ID:11
 xref: PMID:11321068
@@ -135685,7 +135685,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:1818
 name: Nocardia globerula
-synonym: "\" RELATED Proactinomyces []
+synonym: "" RELATED Proactinomyces []
 synonym: "Mycobacterium globerulum" RELATED synonym []
 synonym: "Nocardia globea" RELATED synonym []
 synonym: "Nocardia globosa" RELATED synonym []
@@ -138553,7 +138553,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:28028
 name: Corynebacterium flavescens
-synonym: "\" RELATED Microbacterium []
+synonym: "" RELATED Microbacterium []
 synonym: "Microbacterium flavum <not Microbacterium flavum Kageyama et al. 2008>" RELATED synonym []
 synonym: "Mycobacterium flavum" RELATED synonym []
 xref: GC_ID:11
@@ -148724,7 +148724,7 @@ is_a: OBI:0100026 ! organism
 id: NCBITaxon:29432
 name: Psychrobacter phenylpyruvicus
 alt_id: NCBITaxon:45612
-synonym: "\" RELATED Moraxella []
+synonym: "" RELATED Moraxella []
 synonym: "Moraxella (subgen. Moraxella Lwoff 1939) phenylpyruvica (Bovre and Henriksen 1967) Bovre 1984" RELATED synonym []
 synonym: "Moraxella phenylpyruvica" RELATED synonym []
 synonym: "Moraxella polymorpha" RELATED synonym []
@@ -152257,7 +152257,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:265959
 name: Komagataeibacter saccharivorans
-synonym: "\" RELATED Komagatabacter []
+synonym: "" RELATED Komagatabacter []
 synonym: "Gluconacetobacter saccharivorans" RELATED synonym []
 xref: GC_ID:11
 xref: PMID:16957106
@@ -154894,7 +154894,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:854
 name: Fusobacterium russii
-synonym: "\" RELATED Influenzabacillenhnliches []
+synonym: "" RELATED Influenzabacillenhnliches []
 synonym: "Bacteroides russii" RELATED synonym []
 synonym: "Fusibacterium russii" EXACT equivalent_name []
 synonym: "Influenzabacillenhnliches anarobes Satbchen" RELATED synonym []
@@ -159436,7 +159436,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:202789
 name: Actinobaculum massiliense
-synonym: "\" RELATED Actinobaculum []
+synonym: "" RELATED Actinobaculum []
 synonym: "Actinobaculum massiliae" RELATED synonym []
 xref: GC_ID:11
 xref: PMID:25406238
@@ -168845,7 +168845,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:66229
 name: Komagataeibacter intermedius
-synonym: "\" RELATED Komagatabacter []
+synonym: "" RELATED Komagatabacter []
 synonym: "Acetobacter intermedius" RELATED synonym []
 synonym: "Gluconacetobacter intermedius" RELATED synonym []
 xref: GC_ID:11
@@ -170546,7 +170546,7 @@ is_a: OBI:0100026 ! organism
 [Term]
 id: NCBITaxon:35742
 name: Haloarcula sinaiiensis
-synonym: "\" RELATED Haloarcula []
+synonym: "" RELATED Haloarcula []
 xref: GC_ID:11
 xref: PMID:6286602
 xref: PMID:8335078
