@@ -4,7 +4,6 @@ ontology: ncbitaxonmin
 date: 27:10:2023 09:20
 saved-by: Kevin Frey
 auto-generated-by: https://github.com/nfdi4plants/nfdi4plants_ontology/blob/main/ncbitaxonmin.fsx
-import: http://purl.obolibrary.org/obo/ncbitaxon.obo
 remark: This file was created to offer a subset of ncbitaxon, featuring the most popular species in research papers with a focus on plants and microorganisms.
 
 [Term]
