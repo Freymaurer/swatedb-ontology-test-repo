@@ -10,3 +10,8 @@ remark: creator: Kevin Frey
 id: TEST:001
 name: Test Term 42
 def: "A easy to check term to check for correct import!" []
+
+[Term]
+id: TEST:002
+name: Test Term Live Demo
+def: "This was imported just now!" []
