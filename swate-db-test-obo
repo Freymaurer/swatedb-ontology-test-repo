@@ -1,0 +1,12 @@
+format-version: 1.2
+data-version: init/2020-12-01
+saved-by: kevin-frey
+default-namespace: TEST
+ontology: test
+remark: coverage: Test ontology to check update function of SwateDB
+remark: creator: Kevin Frey
+
+[Term]
+id: TEST:001
+name: Test Term 42
+def: "A easy to check term to check for correct import!" []
