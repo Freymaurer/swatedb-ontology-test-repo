@@ -1,0 +1,19 @@
+# Checks this repository's ontology files with SwateDB's parser and validation, the code
+# the SwateDB import runs, on pull requests against main and on pushes to main.
+name: Ontology CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    # Pin a tag or commit SHA instead of @main to take SwateDB updates on your own schedule.
+    uses: Freymaurer/SwateDB/.github/workflows/ontology-ci.yml@main
+    # with:
+    #   config: .swatedb.yml
